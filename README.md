@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**italo-apk/italo-apk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** na **Gran Faculdade** (Jul/2025 – Dez/2027), focado em **Desenvolvimento Back-end** e na construção de soluções práticas em tecnologia.
 
-Here are some ideas to get you started:
+## Em foco neste semestre
+- ⚙️ Desenvolvimento Back-end
+- 🧠 Algoritmos e Estrutura de Dados
+- 🔐 Redes e Segurança da Informação
+- 📊 Modelagem e Gerenciamento de Processos de Negócio (BPM)
+- 🚀 Projeto Integrador: Empregabilidade e Portfólio & Atividade Extensionista III - TI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos e iniciativas
+- **Projeto Integrador — Empregabilidade e Portfólio**: Estruturação de vitrine profissional (GitHub + LinkedIn) e plano de carreira em TI.
+- **Atividade Extensionista III - TI**: Projeto prático voltado à aplicação de tecnologia na sociedade.
+
+## Conecte-se comigo
+- 💼 [LinkedIn](https://www.linkedin.com/in/italo-apk/)
